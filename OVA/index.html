@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA - Definiciones Formales en TGS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-project-diagram"></i>
+                <span>TGS - Definiciones Formales</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#teoria" class="nav-link">Teoría</a></li>
+                <li><a href="#ejemplos" class="nav-link">Ejemplos</a></li>
+                <li><a href="#ejercicios" class="nav-link">Ejercicios</a></li>
+                <li><a href="#juegos" class="nav-link">Juegos</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#creditos" class="nav-link">Créditos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Definiciones Formales en Teoría General de Sistemas</h1>
+            <p class="hero-subtitle">Entrada, Proceso, Salida y Retroalimentación</p>
+            <div class="hero-description">
+                <p>Explora los conceptos fundamentales que definen cómo funcionan los sistemas en cualquier contexto: desde sistemas biológicos hasta organizacionales y tecnológicos.</p>
+            </div>
+            <a href="#teoria" class="btn-primary">Comenzar Aprendizaje</a>
+        </div>
+        <div class="hero-animation">
+            <div class="system-diagram">
+                <div class="system-box entrada">Entrada</div>
+                <div class="arrow">→</div>
+                <div class="system-box proceso">Proceso</div>
+                <div class="arrow">→</div>
+                <div class="system-box salida">Salida</div>
+                <div class="feedback-arrow">↺ Retroalimentación</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contexto" class="section">
+        <div class="container">
+            <h2 class="section-title">Contextualización e Importancia</h2>
+            <div class="content-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>¿Por qué es importante?</h3>
+                    <p>Las definiciones formales de entrada, proceso, salida y retroalimentación constituyen el núcleo conceptual de la Teoría General de Sistemas. Estos elementos permiten modelar, analizar y optimizar cualquier sistema, independientemente de su naturaleza.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Aplicaciones</h3>
+                    <p>Estos conceptos se aplican en ingeniería de software, administración de empresas, biología, educación, manufactura, y prácticamente cualquier disciplina que involucre sistemas complejos.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Pensamiento Sistémico</h3>
+                    <p>Comprender estas definiciones formales desarrolla el pensamiento sistémico, una competencia esencial para resolver problemas complejos en el mundo actual.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="teoria" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Marco Conceptual y Teórico</h2>
+            
+            <div class="theory-content">
+                <div class="concept-card">
+                    <div class="concept-header entrada-color">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <h3>Entrada (Input)</h3>
+                    </div>
+                    <div class="concept-body">
+                        <h4>Definición Formal</h4>
+                        <p class="definition">La <strong>entrada</strong> es el conjunto de recursos, información, energía o materia que un sistema recibe del entorno externo para iniciar o mantener su funcionamiento. Representa el flujo de elementos que cruzan la frontera del sistema desde el ambiente hacia el interior del sistema.</p>
+                        
+                        <h4>Características</h4>
+                        <ul>
+                            <li><strong>Origen externo:</strong> Proviene del entorno o supersistema</li>
+                            <li><strong>Diversidad:</strong> Puede ser tangible (materia prima) o intangible (información)</li>
+                            <li><strong>Medible:</strong> Debe poder cuantificarse o cualificarse</li>
+                            <li><strong>Necesaria:</strong> Sin entrada, el sistema no puede operar</li>
+                        </ul>
+
+                        <h4>Tipos de Entrada</h4>
+                        <div class="types-grid">
+                            <div class="type-item">
+                                <strong>Material:</strong> Materias primas, componentes físicos
+                            </div>
+                            <div class="type-item">
+                                <strong>Energética:</strong> Electricidad, combustible, calor
+                            </div>
+                            <div class="type-item">
+                                <strong>Informacional:</strong> Datos, señales, instrucciones
+                            </div>
+                            <div class="type-item">
+                                <strong>Humana:</strong> Trabajo, conocimiento, habilidades
+                            </div>
+                        </div>
+
+                        <div class="reference">
+                            <p><em>Referencia: Bertalanffy, L. (1968). General System Theory: Foundations, Development, Applications.</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="concept-card">
+                    <div class="concept-header proceso-color">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Proceso (Process/Transformation)</h3>
+                    </div>
+                    <div class="concept-body">
+                        <h4>Definición Formal</h4>
+                        <p class="definition">El <strong>proceso</strong> es el conjunto de operaciones, transformaciones o actividades que el sistema ejecuta sobre las entradas para convertirlas en salidas. Representa la función de transformación del sistema, donde se agrega valor y se cumple el propósito del sistema.</p>
+                        
+                        <h4>Características</h4>
+                        <ul>
+                            <li><strong>Transformador:</strong> Modifica las entradas en algo diferente</li>
+                            <li><strong>Secuencial o paralelo:</strong> Puede tener múltiples etapas</li>
+                            <li><strong>Consume recursos:</strong> Requiere tiempo, energía y capacidad</li>
+                            <li><strong>Orientado a objetivos:</strong> Busca cumplir la finalidad del sistema</li>
+                        </ul>
+
+                        <h4>Elementos del Proceso</h4>
+                        <div class="types-grid">
+                            <div class="type-item">
+                                <strong>Actividades:</strong> Tareas específicas realizadas
+                            </div>
+                            <div class="type-item">
+                                <strong>Recursos:</strong> Medios utilizados en la transformación
+                            </div>
+                            <div class="type-item">
+                                <strong>Reglas:</strong> Procedimientos y normativas
+                            </div>
+                            <div class="type-item">
+                                <strong>Tiempo:</strong> Duración de la transformación
+                            </div>
+                        </div>
+
+                        <div class="reference">
+                            <p><em>Referencia: Checkland, P. (1981). Systems Thinking, Systems Practice.</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="concept-card">
+                    <div class="concept-header salida-color">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <h3>Salida (Output)</h3>
+                    </div>
+                    <div class="concept-body">
+                        <h4>Definición Formal</h4>
+                        <p class="definition">La <strong>salida</strong> es el resultado o producto que el sistema genera después de procesar las entradas. Representa el flujo de elementos que cruzan la frontera del sistema desde el interior hacia el entorno externo, cumpliendo con el objetivo del sistema.</p>
+                        
+                        <h4>Características</h4>
+                        <ul>
+                            <li><strong>Resultado del proceso:</strong> Es consecuencia directa de la transformación</li>
+                            <li><strong>Valor agregado:</strong> Debe tener mayor utilidad que las entradas</li>
+                            <li><strong>Medible:</strong> Debe poder evaluarse su calidad y cantidad</li>
+                            <li><strong>Destino externo:</strong> Se entrega al entorno o a otro sistema</li>
+                        </ul>
+
+                        <h4>Tipos de Salida</h4>
+                        <div class="types-grid">
+                            <div class="type-item">
+                                <strong>Productos:</strong> Bienes tangibles manufacturados
+                            </div>
+                            <div class="type-item">
+                                <strong>Servicios:</strong> Prestaciones intangibles
+                            </div>
+                            <div class="type-item">
+                                <strong>Información:</strong> Reportes, datos procesados
+                            </div>
+                            <div class="type-item">
+                                <strong>Residuos:</strong> Subproductos no deseados
+                            </div>
+                        </div>
+
+                        <div class="reference">
+                            <p><em>Referencia: Ackoff, R. L. (1971). Towards a System of Systems Concepts.</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="concept-card">
+                    <div class="concept-header retroalimentacion-color">
+                        <i class="fas fa-sync-alt"></i>
+                        <h3>Retroalimentación (Feedback)</h3>
+                    </div>
+                    <div class="concept-body">
+                        <h4>Definición Formal</h4>
+                        <p class="definition">La <strong>retroalimentación</strong> es el mecanismo mediante el cual información sobre las salidas del sistema o su comportamiento es devuelta como entrada, permitiendo al sistema autorregularse, corregir desviaciones y mantener su estabilidad o adaptarse a cambios del entorno.</p>
+                        
+                        <h4>Características</h4>
+                        <ul>
+                            <li><strong>Cíclica:</strong> Crea un bucle de información</li>
+                            <li><strong>Reguladora:</strong> Permite control y ajuste del sistema</li>
+                            <li><strong>Informativa:</strong> Proporciona datos sobre el desempeño</li>
+                            <li><strong>Adaptativa:</strong> Facilita el aprendizaje del sistema</li>
+                        </ul>
+
+                        <h4>Tipos de Retroalimentación</h4>
+                        <div class="feedback-types">
+                            <div class="feedback-type positive">
+                                <h5><i class="fas fa-arrow-up"></i> Positiva (Amplificadora)</h5>
+                                <p>Refuerza o amplifica el comportamiento del sistema. Puede llevar a crecimiento exponencial o inestabilidad.</p>
+                                <p class="example"><strong>Ejemplo:</strong> Interés compuesto, crecimiento viral en redes sociales.</p>
+                            </div>
+                            <div class="feedback-type negative">
+                                <h5><i class="fas fa-balance-scale"></i> Negativa (Estabilizadora)</h5>
+                                <p>Contrarresta las desviaciones y mantiene el equilibrio del sistema. Busca la homeostasis.</p>
+                                <p class="example"><strong>Ejemplo:</strong> Termostato, control de calidad, regulación biológica.</p>
+                            </div>
+                        </div>
+
+                        <div class="reference">
+                            <p><em>Referencia: Wiener, N. (1948). Cybernetics: Or Control and Communication in the Animal and the Machine.</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-section">
+                <h3>Videos Educativos</h3>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-embed">
+                            <iframe width="100%" height="315" src="https://youtube.com/embed/09pB3siSBBQ?si=llrUas9FZbF_CrFi" title="Teoría General de Sistemas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <p>Introducción a la Teoría General de Sistemas</p>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-embed">
+                            <iframe width="100%" height="315" src="https://youtube.com/embed/ILKMdAYvwgE?si=rMbdHPtNRX1kd87B" title="Sistemas y Retroalimentación" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <p>Retroalimentación en Sistemas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ejemplos" class="section">
+        <div class="container">
+            <h2 class="section-title">Ejemplos Prácticos</h2>
+            
+            <div class="examples-container">
+                <div class="example-card">
+                    <div class="example-header">
+                        <i class="fas fa-industry"></i>
+                        <h3>Sistema de Manufactura</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="example-item entrada-bg">
+                            <strong>Entrada:</strong> Materias primas (metal, plástico), energía eléctrica, especificaciones de diseño, mano de obra
+                        </div>
+                        <div class="example-item proceso-bg">
+                            <strong>Proceso:</strong> Corte, moldeado, ensamblaje, control de calidad, empaquetado
+                        </div>
+                        <div class="example-item salida-bg">
+                            <strong>Salida:</strong> Productos terminados, residuos industriales, reportes de producción
+                        </div>
+                        <div class="example-item retroalimentacion-bg">
+                            <strong>Retroalimentación:</strong> Inspección de calidad que ajusta parámetros de producción, análisis de defectos para mejorar procesos
+                        </div>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Sistema Educativo</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="example-item entrada-bg">
+                            <strong>Entrada:</strong> Estudiantes, conocimientos previos, recursos didácticos, plan de estudios
+                        </div>
+                        <div class="example-item proceso-bg">
+                            <strong>Proceso:</strong> Enseñanza, aprendizaje, evaluación, tutorías, actividades prácticas
+                        </div>
+                        <div class="example-item salida-bg">
+                            <strong>Salida:</strong> Estudiantes con nuevas competencias, certificados, proyectos realizados
+                        </div>
+                        <div class="example-item retroalimentacion-bg">
+                            <strong>Retroalimentación:</strong> Evaluaciones que identifican áreas de mejora, encuestas de satisfacción que ajustan metodologías
+                        </div>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Sistema de Software</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="example-item entrada-bg">
+                            <strong>Entrada:</strong> Datos del usuario, solicitudes HTTP, archivos, configuraciones
+                        </div>
+                        <div class="example-item proceso-bg">
+                            <strong>Proceso:</strong> Validación de datos, procesamiento algorítmico, consultas a base de datos, cálculos
+                        </div>
+                        <div class="example-item salida-bg">
+                            <strong>Salida:</strong> Respuestas al usuario, reportes, archivos generados, actualizaciones de estado
+                        </div>
+                        <div class="example-item retroalimentacion-bg">
+                            <strong>Retroalimentación:</strong> Logs de errores que activan correcciones, métricas de rendimiento que optimizan algoritmos
+                        </div>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <i class="fas fa-heartbeat"></i>
+                        <h3>Sistema Biológico (Cuerpo Humano)</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="example-item entrada-bg">
+                            <strong>Entrada:</strong> Alimentos, agua, oxígeno, estímulos sensoriales
+                        </div>
+                        <div class="example-item proceso-bg">
+                            <strong>Proceso:</strong> Digestión, metabolismo, circulación, respiración, procesamiento neuronal
+                        </div>
+                        <div class="example-item salida-bg">
+                            <strong>Salida:</strong> Energía, movimiento, desechos (CO₂, orina), respuestas conductuales
+                        </div>
+                        <div class="example-item retroalimentacion-bg">
+                            <strong>Retroalimentación:</strong> Sensación de hambre/saciedad, regulación de temperatura corporal, ajuste de frecuencia cardíaca
+                        </div>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <i class="fas fa-building"></i>
+                        <h3>Sistema Organizacional</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="example-item entrada-bg">
+                            <strong>Entrada:</strong> Capital, empleados, información de mercado, recursos materiales
+                        </div>
+                        <div class="example-item proceso-bg">
+                            <strong>Proceso:</strong> Planificación estratégica, producción, marketing, gestión de recursos humanos
+                        </div>
+                        <div class="example-item salida-bg">
+                            <strong>Salida:</strong> Productos/servicios, utilidades, informes financieros, impacto social
+                        </div>
+                        <div class="example-item retroalimentacion-bg">
+                            <strong>Retroalimentación:</strong> Análisis de ventas que ajusta estrategias, evaluación de desempeño que mejora procesos
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ejercicios" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Ejercicios Interactivos</h2>
+            
+            <div class="exercise-container">
+                <div class="exercise-card">
+                    <h3>Ejercicio 1: Identificar Componentes del Sistema</h3>
+                    <p class="exercise-description">Lee el siguiente caso y clasifica cada elemento como Entrada, Proceso, Salida o Retroalimentación:</p>
+                    
+                    <div class="case-study">
+                        <p><strong>Caso:</strong> Una cafetería recibe granos de café, agua y leche (A). Los baristas preparan las bebidas siguiendo recetas específicas (B). Los clientes reciben sus bebidas y pagan (C). Las encuestas de satisfacción permiten mejorar las recetas (D).</p>
+                    </div>
+
+                    <div class="exercise-options">
+                        <div class="option-group">
+                            <label>A - Granos de café, agua y leche:</label>
+                            <select class="exercise-select" data-exercise="1" data-question="1" data-answer="entrada">
+                                <option value="">Selecciona...</option>
+                                <option value="entrada">Entrada</option>
+                                <option value="proceso">Proceso</option>
+                                <option value="salida">Salida</option>
+                                <option value="retroalimentacion">Retroalimentación</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>B - Preparación de bebidas:</label>
+                            <select class="exercise-select" data-exercise="1" data-question="2" data-answer="proceso">
+                                <option value="">Selecciona...</option>
+                                <option value="entrada">Entrada</option>
+                                <option value="proceso">Proceso</option>
+                                <option value="salida">Salida</option>
+                                <option value="retroalimentacion">Retroalimentación</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>C - Bebidas entregadas y pago:</label>
+                            <select class="exercise-select" data-exercise="1" data-question="3" data-answer="salida">
+                                <option value="">Selecciona...</option>
+                                <option value="entrada">Entrada</option>
+                                <option value="proceso">Proceso</option>
+                                <option value="salida">Salida</option>
+                                <option value="retroalimentacion">Retroalimentación</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>D - Encuestas de satisfacción:</label>
+                            <select class="exercise-select" data-exercise="1" data-question="4" data-answer="retroalimentacion">
+                                <option value="">Selecciona...</option>
+                                <option value="entrada">Entrada</option>
+                                <option value="proceso">Proceso</option>
+                                <option value="salida">Salida</option>
+                                <option value="retroalimentacion">Retroalimentación</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn-check" onclick="checkExercise(1)">Verificar Respuestas</button>
+                    <div class="feedback" id="feedback-1"></div>
+                </div>
+
+                <div class="exercise-card">
+                    <h3>Ejercicio 2: Tipo de Retroalimentación</h3>
+                    <p class="exercise-description">Identifica si los siguientes ejemplos corresponden a retroalimentación positiva o negativa:</p>
+                    
+                    <div class="exercise-options">
+                        <div class="option-group">
+                            <label>1. Un termostato que apaga la calefacción cuando se alcanza la temperatura deseada:</label>
+                            <select class="exercise-select" data-exercise="2" data-question="1" data-answer="negativa">
+                                <option value="">Selecciona...</option>
+                                <option value="positiva">Retroalimentación Positiva</option>
+                                <option value="negativa">Retroalimentación Negativa</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>2. El efecto viral en redes sociales donde más compartidos generan más visualizaciones:</label>
+                            <select class="exercise-select" data-exercise="2" data-question="2" data-answer="positiva">
+                                <option value="">Selecciona...</option>
+                                <option value="positiva">Retroalimentación Positiva</option>
+                                <option value="negativa">Retroalimentación Negativa</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>3. El control de crucero de un automóvil que ajusta la velocidad para mantenerla constante:</label>
+                            <select class="exercise-select" data-exercise="2" data-question="3" data-answer="negativa">
+                                <option value="">Selecciona...</option>
+                                <option value="positiva">Retroalimentación Positiva</option>
+                                <option value="negativa">Retroalimentación Negativa</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>4. El pánico financiero donde las ventas masivas provocan más ventas:</label>
+                            <select class="exercise-select" data-exercise="2" data-question="4" data-answer="positiva">
+                                <option value="">Selecciona...</option>
+                                <option value="positiva">Retroalimentación Positiva</option>
+                                <option value="negativa">Retroalimentación Negativa</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn-check" onclick="checkExercise(2)">Verificar Respuestas</button>
+                    <div class="feedback" id="feedback-2"></div>
+                </div>
+
+                <div class="exercise-card">
+                    <h3>Ejercicio 3: Diseña tu Propio Sistema</h3>
+                    <p class="exercise-description">Piensa en un sistema de tu vida cotidiana y completa los siguientes campos:</p>
+                    
+                    <div class="exercise-form">
+                        <div class="form-group">
+                            <label>Nombre del Sistema:</label>
+                            <input type="text" id="system-name" placeholder="Ej: Sistema de estudio personal">
+                        </div>
+                        <div class="form-group">
+                            <label>Entradas:</label>
+                            <textarea id="system-input" rows="3" placeholder="Describe las entradas del sistema..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Procesos:</label>
+                            <textarea id="system-process" rows="3" placeholder="Describe los procesos del sistema..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Salidas:</label>
+                            <textarea id="system-output" rows="3" placeholder="Describe las salidas del sistema..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Retroalimentación:</label>
+                            <textarea id="system-feedback" rows="3" placeholder="Describe la retroalimentación del sistema..."></textarea>
+                        </div>
+                    </div>
+                    <button class="btn-check" onclick="validateSystemDesign()">Validar Diseño</button>
+                    <div class="feedback" id="feedback-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="juegos" class="section">
+        <div class="container">
+            <h2 class="section-title">Juegos Interactivos</h2>
+            
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-header">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <h3>Juego 1: Conecta el Sistema</h3>
+                    </div>
+                    <p>Arrastra los elementos a la categoría correcta del sistema</p>
+                    <button class="btn-game" onclick="startGame1()">Jugar</button>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-header">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>Juego 2: Simulador de Sistema</h3>
+                    </div>
+                    <p>Controla un sistema y observa cómo la retroalimentación afecta su comportamiento</p>
+                    <button class="btn-game" onclick="startGame2()">Jugar</button>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-header">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Juego 3: Desafío de Sistemas</h3>
+                    </div>
+                    <p>Responde preguntas de opción múltiple contra el reloj</p>
+                    <button class="btn-game" onclick="startGame3()">Jugar</button>
+                </div>
+            </div>
+
+            <div id="game-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close-modal" onclick="closeGameModal()">&times;</span>
+                    <div id="game-container"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Evaluación Final</h2>
+            
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <div class="quiz-info">
+                        <p><i class="fas fa-question-circle"></i> <span id="question-count">Pregunta 1 de 10</span></p>
+                        <p><i class="fas fa-star"></i> <span id="quiz-score">Puntaje: 0</span></p>
+                    </div>
+                    <div class="quiz-timer">
+                        <i class="fas fa-clock"></i>
+                        <span id="timer">15:00</span>
+                    </div>
+                </div>
+
+                <div id="quiz-content">
+                    <div class="quiz-question">
+                        <h3 id="question-text">Cargando pregunta...</h3>
+                        <div id="quiz-options" class="quiz-options"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-controls">
+                    <button class="btn-secondary" id="prev-btn" onclick="previousQuestion()" disabled>Anterior</button>
+                    <button class="btn-primary" id="next-btn" onclick="nextQuestion()">Siguiente</button>
+                    <button class="btn-primary" id="submit-btn" onclick="submitQuiz()" style="display:none;">Enviar Quiz</button>
+                </div>
+
+                <div id="quiz-result" class="quiz-result" style="display:none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="creditos" class="section">
+        <div class="container">
+            <h2 class="section-title">Créditos y Referencias</h2>
+            
+            <div class="credits-content">
+                <div class="credits-card">
+                    <h3><i class="fas fa-user-graduate"></i> Autoría</h3>
+                    <p><strong>Desarrollado por:</strong> KAROL ARENAS</p>
+                    <p><strong>Asignatura:</strong> Teoría General de Sistemas</p>
+                    <p><strong>Institución:</strong> UNISIMON</p>
+                    <p><strong>Fecha:</strong> Mayo 2026</p>
+                </div>
+
+                <div class="credits-card">
+                    <h3><i class="fas fa-book"></i> Referencias Bibliográficas</h3>
+                    <ol class="references-list">
+                        <li>Bertalanffy, L. V. (1968). <em>General System Theory: Foundations, Development, Applications.</em> George Braziller.</li>
+                        <li>Checkland, P. (1981). <em>Systems Thinking, Systems Practice.</em> John Wiley & Sons.</li>
+                        <li>Ackoff, R. L. (1971). Towards a System of Systems Concepts. <em>Management Science, 17</em>(11), 661-671.</li>
+                        <li>Wiener, N. (1948). <em>Cybernetics: Or Control and Communication in the Animal and the Machine.</em> MIT Press.</li>
+                        <li>Meadows, D. H. (2008). <em>Thinking in Systems: A Primer.</em> Chelsea Green Publishing.</li>
+                        <li>Senge, P. M. (1990). <em>The Fifth Discipline: The Art and Practice of the Learning Organization.</em> Doubleday.</li>
+                        <li>Forrester, J. W. (1961). <em>Industrial Dynamics.</em> MIT Press.</li>
+                        <li>Churchman, C. W. (1968). <em>The Systems Approach.</em> Delacorte Press.</li>
+                    </ol>
+                </div>
+
+                <div class="credits-card">
+                    <h3><i class="fas fa-tools"></i> Herramientas Utilizadas</h3>
+                    <ul class="tools-list">
+                        <li><strong>Desarrollo Web:</strong> HTML5, CSS3, JavaScript</li>
+                        <li><strong>Diseño:</strong> Font Awesome (iconos)</li>
+                        <li><strong>Videos:</strong> YouTube (contenido educativo)</li>
+                        <li><strong>Asistencia IA:</strong> Cascade AI</li>
+                        <li><strong>Control de Versiones:</strong> Git</li>
+                    </ul>
+                </div>
+
+                <div class="credits-card">
+                    <h3><i class="fas fa-images"></i> Recursos Multimedia</h3>
+                    <ul class="resources-list">
+                        <li>Videos educativos de YouTube bajo licencia Creative Commons</li>
+                        <li>Iconos de Font Awesome (Licencia MIT)</li>
+                        <li>Animaciones y gráficos creados específicamente para esta OVA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2026 - Objeto Virtual de Aprendizaje desarrollado para fines educativos</p>
+                <p>Teoría General de Sistemas - UNISIMON</p>
+            </div>
+        </div>
+    </section>
+
+    <button id="scrollTop" class="scroll-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/exercises.js"></script>
+    <script src="js/games.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
